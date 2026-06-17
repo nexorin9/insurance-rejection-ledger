@@ -1,0 +1,210 @@
+{
+  "total_rejection_codes": 22,
+  "total_rule_codes": 22,
+  "covered_codes_count": 22,
+  "uncovered_codes_count": 0,
+  "total_records": 50,
+  "uncovered_records": 0,
+  "uncovered_ratio": 0.0,
+  "uncovered_ratio_pct": 0.0,
+  "is_uncovered_acceptable": true,
+  "covered_details": [
+    {
+      "code": "E001",
+      "reason": "限二级以上医院使用",
+      "record_count": 13,
+      "rule_type": "hospital_level",
+      "rule_text": "注射用盐酸胺碘酮、盐酸多柔比星注射液、骨肽注射液等药品，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E002",
+      "reason": "超适应症用药",
+      "record_count": 7,
+      "rule_type": "indication",
+      "rule_text": "奥美拉唑肠溶胶囊、吉非替尼片、阿司匹林肠溶片等药品，须严格按照说明书适应症使用，超适应症用药医保不予支付"
+    },
+    {
+      "code": "E003",
+      "reason": "超出医保支付限额",
+      "record_count": 6,
+      "rule_type": "dosage_limit",
+      "rule_text": "硫酸软骨素注射液、肠内营养混悬液等药品，单次使用量不得超过医保支付限额标准"
+    },
+    {
+      "code": "E004",
+      "reason": "限二级以上使用",
+      "record_count": 4,
+      "rule_type": "hospital_level",
+      "rule_text": "左氧氟沙星片、头孢哌酮舒巴坦钠等抗菌药物，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E005",
+      "reason": "超量使用",
+      "record_count": 2,
+      "rule_type": "dosage_limit",
+      "rule_text": "甘精胰岛素注射液、重组人血小板生成素注射液等药品，须按医保规定剂量使用，超量部分不予支付"
+    },
+    {
+      "code": "E006",
+      "reason": "限二级以上使用",
+      "record_count": 2,
+      "rule_type": "hospital_level",
+      "rule_text": "替格瑞洛片、氯吡格雷片等心血管类药品，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E007",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "复方氨基酸注射液须严格按照说明书适应症使用，用于营养支持治疗"
+    },
+    {
+      "code": "E008",
+      "reason": "超量使用",
+      "record_count": 1,
+      "rule_type": "dosage_limit",
+      "rule_text": "甲钴胺片单次使用量不超过4片，超量使用不予支付"
+    },
+    {
+      "code": "E009",
+      "reason": "限二级以上使用",
+      "record_count": 1,
+      "rule_type": "hospital_level",
+      "rule_text": "利拉鲁肽注射液限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E010",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "坦索罗辛缓释胶囊须用于说明书适应症范围内，超适应症用药不予支付"
+    },
+    {
+      "code": "E011",
+      "reason": "超量使用",
+      "record_count": 1,
+      "rule_type": "hospital_level",
+      "rule_text": "兰索拉唑肠溶片等质子泵抑制剂类药品，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E012",
+      "reason": "限二级以上使用",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "胞磷胆碱钠胶囊须严格按照说明书适应症使用，超适应症用药医保不予支付"
+    },
+    {
+      "code": "E013",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "达格列净片限说明书适应症范围内使用，超适应症用药不予支付"
+    },
+    {
+      "code": "E014",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "复方甘草酸单铵S注射液须按药品说明书适应症使用"
+    },
+    {
+      "code": "E015",
+      "reason": "限二级以上使用",
+      "record_count": 1,
+      "rule_type": "hospital_level",
+      "rule_text": "大株红景天注射液等中成药注射剂，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E016",
+      "reason": "超量使用",
+      "record_count": 1,
+      "rule_type": "dosage_limit",
+      "rule_text": "布洛芬缓释胶囊单次用量不超过3粒，超量部分医保不予支付"
+    },
+    {
+      "code": "E017",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "氯雷他定片须用于说明书适应症范围内的过敏症状治疗"
+    },
+    {
+      "code": "E018",
+      "reason": "超量使用",
+      "record_count": 1,
+      "rule_type": "hospital_level",
+      "rule_text": "泮托拉唑钠肠溶片等质子泵抑制剂，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E019",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "阿托伐他汀钙片须用于高脂血症及心脑血管疾病适应症"
+    },
+    {
+      "code": "E020",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "hospital_level",
+      "rule_text": "磷酸肌酸钠注射液等心脏相关药品，限二级以上（含二级）医疗机构使用"
+    },
+    {
+      "code": "E021",
+      "reason": "限二级以上使用",
+      "record_count": 1,
+      "rule_type": "indication",
+      "rule_text": "二甲双胍片须用于2型糖尿病治疗，超适应症用药不予支付"
+    },
+    {
+      "code": "E022",
+      "reason": "超适应症用药",
+      "record_count": 1,
+      "rule_type": "dosage_limit",
+      "rule_text": "格列齐特缓释片单次用量不超过5mg，超量使用医保不予支付"
+    }
+  ],
+  "uncovered_details": [],
+  "rules_by_type": [
+    {
+      "type": "hospital_level",
+      "count": 8,
+      "codes": [
+        "E001",
+        "E004",
+        "E006",
+        "E009",
+        "E011",
+        "E015",
+        "E018",
+        "E020"
+      ]
+    },
+    {
+      "type": "indication",
+      "count": 9,
+      "codes": [
+        "E002",
+        "E007",
+        "E010",
+        "E012",
+        "E013",
+        "E014",
+        "E017",
+        "E019",
+        "E021"
+      ]
+    },
+    {
+      "type": "dosage_limit",
+      "count": 5,
+      "codes": [
+        "E003",
+        "E005",
+        "E008",
+        "E016",
+        "E022"
+      ]
+    }
+  ]
+}

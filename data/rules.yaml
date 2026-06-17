@@ -1,0 +1,323 @@
+rules:
+  - id: R001
+    code: E001
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E001
+    action:
+      action_type: reject
+      rejection_code: E001
+      message: 限二级以上医院使用
+    rule_text: 注射用盐酸胺碘酮、盐酸多柔比星注射液、骨肽注射液等药品，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R002
+    code: E002
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E002
+    action:
+      action_type: reject
+      rejection_code: E002
+      message: 超适应症用药
+    rule_text: 奥美拉唑肠溶胶囊、吉非替尼片、阿司匹林肠溶片等药品，须严格按照说明书适应症使用，超适应症用药医保不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R003
+    code: E003
+    type: dosage_limit
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E003
+      - field: quantity
+        operator: ">"
+        value: "4"
+    action:
+      action_type: reject
+      rejection_code: E003
+      message: 超出医保支付限额
+    rule_text: 硫酸软骨素注射液、肠内营养混悬液等药品，单次使用量不得超过医保支付限额标准
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R004
+    code: E004
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E004
+    action:
+      action_type: reject
+      rejection_code: E004
+      message: 限二级以上使用
+    rule_text: 左氧氟沙星片、头孢哌酮舒巴坦钠等抗菌药物，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R005
+    code: E005
+    type: dosage_limit
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E005
+      - field: quantity
+        operator: ">"
+        value: "2"
+    action:
+      action_type: reject
+      rejection_code: E005
+      message: 超量使用
+    rule_text: 甘精胰岛素注射液、重组人血小板生成素注射液等药品，须按医保规定剂量使用，超量部分不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R006
+    code: E006
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E006
+    action:
+      action_type: reject
+      rejection_code: E006
+      message: 限二级以上使用
+    rule_text: 替格瑞洛片、氯吡格雷片等心血管类药品，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R007
+    code: E007
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E007
+    action:
+      action_type: reject
+      rejection_code: E007
+      message: 超适应症用药
+    rule_text: 复方氨基酸注射液须严格按照说明书适应症使用，用于营养支持治疗
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R008
+    code: E008
+    type: dosage_limit
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E008
+      - field: quantity
+        operator: ">"
+        value: "4"
+    action:
+      action_type: reject
+      rejection_code: E008
+      message: 超量使用
+    rule_text: 甲钴胺片单次使用量不超过4片，超量使用不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R009
+    code: E009
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E009
+    action:
+      action_type: reject
+      rejection_code: E009
+      message: 限二级以上使用
+    rule_text: 利拉鲁肽注射液限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R010
+    code: E010
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E010
+    action:
+      action_type: reject
+      rejection_code: E010
+      message: 超适应症用药
+    rule_text: 坦索罗辛缓释胶囊须用于说明书适应症范围内，超适应症用药不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R011
+    code: E011
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E011
+    action:
+      action_type: reject
+      rejection_code: E011
+      message: 限二级以上使用
+    rule_text: 兰索拉唑肠溶片等质子泵抑制剂类药品，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R012
+    code: E012
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E012
+    action:
+      action_type: reject
+      rejection_code: E012
+      message: 超适应症用药
+    rule_text: 胞磷胆碱钠胶囊须严格按照说明书适应症使用，超适应症用药医保不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R013
+    code: E013
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E013
+    action:
+      action_type: reject
+      rejection_code: E013
+      message: 超适应症用药
+    rule_text: 达格列净片限说明书适应症范围内使用，超适应症用药不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R014
+    code: E014
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E014
+    action:
+      action_type: reject
+      rejection_code: E014
+      message: 超适应症用药
+    rule_text: 复方甘草酸单铵S注射液须按药品说明书适应症使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R015
+    code: E015
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E015
+    action:
+      action_type: reject
+      rejection_code: E015
+      message: 限二级以上使用
+    rule_text: 大株红景天注射液等中成药注射剂，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R016
+    code: E016
+    type: dosage_limit
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E016
+      - field: quantity
+        operator: ">"
+        value: "3"
+    action:
+      action_type: reject
+      rejection_code: E016
+      message: 超量使用
+    rule_text: 布洛芬缓释胶囊单次用量不超过3粒，超量部分医保不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R017
+    code: E017
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E017
+    action:
+      action_type: reject
+      rejection_code: E017
+      message: 超适应症用药
+    rule_text: 氯雷他定片须用于说明书适应症范围内的过敏症状治疗
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R018
+    code: E018
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E018
+    action:
+      action_type: reject
+      rejection_code: E018
+      message: 限二级以上使用
+    rule_text: 泮托拉唑钠肠溶片等质子泵抑制剂，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R019
+    code: E019
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E019
+    action:
+      action_type: reject
+      rejection_code: E019
+      message: 超适应症用药
+    rule_text: 阿托伐他汀钙片须用于高脂血症及心脑血管疾病适应症
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R020
+    code: E020
+    type: hospital_level
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E020
+    action:
+      action_type: reject
+      rejection_code: E020
+      message: 限二级以上使用
+    rule_text: 磷酸肌酸钠注射液等心脏相关药品，限二级以上（含二级）医疗机构使用
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 凡例
+
+  - id: R021
+    code: E021
+    type: indication
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E021
+    action:
+      action_type: reject
+      rejection_code: E021
+      message: 超适应症用药
+    rule_text: 二甲双胍片须用于2型糖尿病治疗，超适应症用药不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分
+
+  - id: R022
+    code: E022
+    type: dosage_limit
+    conditions:
+      - field: item_code
+        operator: starts_with
+        value: E022
+      - field: quantity
+        operator: ">"
+        value: "5"
+    action:
+      action_type: reject
+      rejection_code: E022
+      message: 超量使用
+    rule_text: 格列齐特缓释片单次用量不超过5mg，超量使用医保不予支付
+    source: 《国家基本医疗保险、工伤保险和生育保险药品目录》2024版 药品部分

@@ -1,0 +1,4 @@
+rules_path: data/rules.yaml
+db_path: data/ledger.db
+data_dir: data
+output_dir: output

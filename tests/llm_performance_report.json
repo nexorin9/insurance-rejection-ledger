@@ -1,0 +1,21 @@
+{
+  "total_records": 50,
+  "total_wall_time_sec": 1.61,
+  "success_count": 50,
+  "fallback_count": 0,
+  "failed_count": 0,
+  "success_rate_pct": 100.0,
+  "fallback_rate_pct": 0.0,
+  "avg_duration_ms": 94.28,
+  "records_per_second": 31.01,
+  "thresholds": {
+    "total_time_sec_max": 60,
+    "success_rate_min_pct": 95,
+    "fallback_rate_max_pct": 5
+  },
+  "assertions": {
+    "total_time_pass": true,
+    "success_rate_pass": true,
+    "fallback_rate_pass": true
+  }
+}
